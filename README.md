@@ -19,11 +19,12 @@ com sobrescrita antes de excluir quando o Android deixa.
 ## Telas
 
 <p>
-  <img src="docs/telas/1-abertura.png" alt="Tela inicial do Kevin Mídia Apagada: recuperar foto, vídeo e áudio apagados" width="180">
-  <img src="docs/telas/2-achados.png" alt="Cópias escondidas achadas: miniatura, órfã e escondida" width="180">
-  <img src="docs/telas/3-selecionados.png" alt="Fotos apagadas selecionadas para recuperar ou apagar pra sempre" width="180">
-  <img src="docs/telas/5-apagar-pra-sempre.png" alt="Confirmação de apagar pra sempre com aviso honesto" width="180">
-  <img src="docs/telas/6-rebusca-zerada.png" alt="Rebusca zerada depois de apagar pra sempre" width="180">
+  <img src="IMG-20261228-WA1906.jpg" alt="Tela inicial do Kevin Mídia Apagada: recuperar foto, vídeo e áudio apagados" width="180">
+  <img src="IMG-20261228-WA8551.jpg" alt="Cópias escondidas achadas: miniatura, órfã e escondida" width="180">
+  <img src="IMG-20261228-WA9411.jpg" alt="Fotos apagadas selecionadas para recuperar ou apagar pra sempre" width="180">
+  <img src="IMG-20261228-WA0847.jpg" alt="Cópias recuperadas para a pasta Recuperadas" width="180">
+  <img src="IMG-20261228-WA2458.jpg" alt="Confirmação de apagar pra sempre com aviso honesto" width="180">
+  <img src="IMG-20261228-WA9585.jpg" alt="Rebusca zerada depois de apagar pra sempre" width="180">
 </p>
 
 As telas acima usam imagens fictícias de teste, sem foto de ninguém.
@@ -208,11 +209,12 @@ sender's chat.
 - Android 8.0+ (API 26), no root needed. MIT license, no warranty.
 
 Screenshots use fictional test images:
-[opening screen](docs/telas/1-abertura.png),
-[hidden copies found](docs/telas/2-achados.png),
-[selected items](docs/telas/3-selecionados.png),
-[delete forever confirmation](docs/telas/5-apagar-pra-sempre.png),
-[zero results on re-search](docs/telas/6-rebusca-zerada.png).
+[opening screen](IMG-20261228-WA1906.jpg),
+[hidden copies found](IMG-20261228-WA8551.jpg),
+[selected items](IMG-20261228-WA9411.jpg),
+[recovered copies](IMG-20261228-WA0847.jpg),
+[delete forever confirmation](IMG-20261228-WA2458.jpg),
+[zero results on re-search](IMG-20261228-WA9585.jpg).
 
 Keywords: recover deleted photos, recover deleted videos, recover
 deleted audio, deleted WhatsApp photo recovery, hidden thumbnail,
@@ -267,11 +269,12 @@ chat de quien envió.
 - Android 8.0+ (API 26), sin root. Licencia MIT, sin garantía.
 
 Las capturas usan imágenes ficticias de prueba:
-[pantalla inicial](docs/telas/1-abertura.png),
-[copias ocultas encontradas](docs/telas/2-achados.png),
-[elementos seleccionados](docs/telas/3-selecionados.png),
-[confirmación de borrar para siempre](docs/telas/5-apagar-pra-sempre.png),
-[cero resultados al buscar de nuevo](docs/telas/6-rebusca-zerada.png).
+[pantalla inicial](IMG-20261228-WA1906.jpg),
+[copias ocultas encontradas](IMG-20261228-WA8551.jpg),
+[elementos seleccionados](IMG-20261228-WA9411.jpg),
+[copias recuperadas](IMG-20261228-WA0847.jpg),
+[confirmación de borrar para siempre](IMG-20261228-WA2458.jpg),
+[cero resultados al buscar de nuevo](IMG-20261228-WA9585.jpg).
 
 Palabras clave: recuperar fotos borradas, recuperar videos borrados,
 recuperar audios borrados, foto borrada de WhatsApp, miniatura
